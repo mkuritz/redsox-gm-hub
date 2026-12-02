@@ -1,12 +1,20 @@
 {
- "generated": "2026-11-23T07:05:57-05:00",
+ "generated": "2026-12-02T07:05:54-05:00",
  "seasons": {
   "nfl": 2026,
   "mlb": 2026,
   "nhl": 20262027
  },
  "checked": 39,
- "conflicts": [],
+ "conflicts": [
+  {
+   "src": "roster.json",
+   "sport": "mlb",
+   "player": "Jarren Duran",
+   "team": "BOS",
+   "why": "not on BOS live 2026 roster for 2026-12-02"
+  }
+ ],
  "unverified": [],
  "stale": [],
  "notes": []
