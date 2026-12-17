@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T07:05:44-05:00",
+ "updated": "2026-12-17T07:05:43-05:00",
  "data": {
-  "lastRun": "2026-12-16T07:05:44-05:00",
+  "lastRun": "2026-12-17T07:05:43-05:00",
   "mode": "news",
   "status": {
    "transactions.json": "updated",
-   "injuries.json": "unchanged",
+   "injuries.json": "updated",
    "news.json": "updated",
    "rumors.json": "updated"
   },
